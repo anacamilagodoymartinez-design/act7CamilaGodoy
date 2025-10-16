@@ -1,0 +1,31 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.hero {
+  background: #fcd9e1;
+  height: 400px;
+  background-image: url('../images/floresfondo.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #000;
+}
+
+.btn-pink {
+  background-color: #ff0080;
+  color: #fff;
+  border: none;
+}
+
+.btn-pink:hover {
+  background-color: #e60073;
+}
+
+.text-pink {
+  color: #ff0080;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+}
